@@ -1,0 +1,15 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "clicker",
+  "version": "0.1.0",
+  "identifier": "com.example.clicker",
+  "build": {
+    "frontendDist": "../src"
+  },
+  "app": {
+    "windows": [{ "title": "Clicker", "width": 800, "height": 600 }]
+  },
+  "bundle": {
+    "icon": ["icons/icon.png"]
+  }
+}
