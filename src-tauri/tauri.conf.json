@@ -10,6 +10,6 @@
     "windows": [{ "title": "Clicker", "width": 800, "height": 600 }]
   },
   "bundle": {
-    "icon": ["icons/icon.png"]
+    "icon": ["icons/icon.png", "icons/icon.ico"]
   }
 }
